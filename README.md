@@ -130,4 +130,4 @@ git pull && sudo systemctl restart equipment-rental  # 새 코드 반영
 
 ## AI 활용
 
-코드와 테스트의 초안 작성에 Claude 를 활용했습니다. 자세한 내용은 `docs/report.pdf` 에 정리합니다.
+코드, 테스트, 문서의 초안 작성에 Claude를 활용했습니다.
