@@ -1,0 +1,12 @@
+[Unit]
+Description=Equipment rental web service
+After=network.target
+
+[Service]
+User=__USER__
+WorkingDirectory=__DIR__
+ExecStart=__DIR__/venv/bin/gunicorn -w 2 -b 0.0.0.0:__PORT__ app:app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
